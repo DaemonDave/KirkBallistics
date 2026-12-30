@@ -81,10 +81,10 @@ Conversions to SI Units:
 
 
 Interpolations at suspected distance
-At 153.1059 Yards
+At 153.1059 Yards (140m)
 Bullet Velocity: 2461.399 ft/s  ----> 750.1128 m/s
 Energy Pound-Foot : 2059.0636 Pound-Foot -----> 2791.715 Nm
-
+Bullet Drop: 2.753561495 inches ----> 0.06994046 m
 
 1 Foot-Pound = 1.385818 Nm
 Bullet Velocity Converted:
