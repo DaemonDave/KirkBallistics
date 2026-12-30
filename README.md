@@ -71,11 +71,14 @@ Average Bullet Drop over Range
 Long Range Bullet Drop:
 <img width="1198" height="909" alt="image" src="https://github.com/user-attachments/assets/e5f79e14-0829-4fb9-8420-15b42cb9390a" />
 
+
+Professor Maher's Time Difference from Crack to Thump: 0.241s or 241ms
+
 Conversions to SI Units:
 
 1 Yard            = 0.9144m
 100 Yards         = 91.44m
-153.1059 Yards    = 140m  (as per Professor Rob Maher's analysis)
+153.1059 Yards    = 140m  (as per Professor Rob Maher's data analysis)
 200 Yards         = 182.88m
 300 Yards         = 274.32m
 
@@ -85,10 +88,20 @@ At 153.1059 Yards (140m)
 Bullet Velocity: 2461.399 ft/s  ----> 750.1128 m/s
 Energy Pound-Foot : 2059.0636 Pound-Foot -----> 2791.715 Nm
 Bullet Drop: 2.753561495 inches ----> 0.06994046 m
+Wind Drift (at 10 MPH): 2.6993888 inches ---> 0.06856448 m    
 
-1 Foot-Pound = 1.385818 Nm
 Bullet Velocity Converted:
+            1 ft/s          0.3048 m/s
+0M          2920 ft/s      890.016 m/s
+91.44m      2617 ft/s      797.6616 m/s
+797.6616     461.399 ft/s  750.1128 m/s
+
+
+Bullet Energy Converted:
+1 Foot-Pound = 1.385818 Nm
 2820 Foot Pounds = 3823.407 Nm
+2280 Foot Pounds = 3091.265 Nm
+1826  Foot Pounds = 2475.724 Nm
 
 
 Product Safety Sheet: [https://www.remington.com/on/demandware.static/-/Library-Sites-RemingtonSharedLibrary/default/dw31ba2518/productPdfFiles/7VO_Centerfire_Rifle_Ammunition_SDS_NA_09262024.pdf]
