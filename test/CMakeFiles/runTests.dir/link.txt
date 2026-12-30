@@ -1,0 +1,1 @@
+/usr/bin/c++ -rdynamic -Wl,--dependency-file=CMakeFiles/runTests.dir/link.d CMakeFiles/runTests.dir/pbr_check.cpp.o CMakeFiles/runTests.dir/ballistics_check.cpp.o -o runTests  -lgtest -lgtest_main -lpthread ../libballistics.a -lm

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libballistics.a CMakeFiles/ballistics.dir/angle.c.o CMakeFiles/ballistics.dir/atmosphere.c.o CMakeFiles/ballistics.dir/ballistics.c.o CMakeFiles/ballistics.dir/pbr.c.o
+/usr/bin/ranlib libballistics.a

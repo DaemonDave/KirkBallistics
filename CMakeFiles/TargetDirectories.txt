@@ -1,0 +1,16 @@
+/home/dave/mentat/CharlieKirkAssassination/libballistics/CMakeFiles/example.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/CMakeFiles/ballistics.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/CMakeFiles/install_ballistics.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/CMakeFiles/edit_cache.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/CMakeFiles/rebuild_cache.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/CMakeFiles/list_install_components.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/CMakeFiles/install.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/CMakeFiles/install/local.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/CMakeFiles/install/strip.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/test/CMakeFiles/runTests.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/test/CMakeFiles/edit_cache.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/test/CMakeFiles/rebuild_cache.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/test/CMakeFiles/list_install_components.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/test/CMakeFiles/install.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/test/CMakeFiles/install/local.dir
+/home/dave/mentat/CharlieKirkAssassination/libballistics/test/CMakeFiles/install/strip.dir
