@@ -55,6 +55,8 @@ Usage 	Big Game
 
 Velocity Profile over distance:
 <img width="474" height="474" alt="image" src="https://github.com/user-attachments/assets/67ec3ca0-7382-4b8b-833f-531fd518d151" />
+<img width="1211" height="913" alt="image" src="https://github.com/user-attachments/assets/4768d525-82a2-4156-bd51-b0864f110571" />
+
 
 Energy Profile over distance:
 <img width="1198" height="909" alt="image" src="https://github.com/user-attachments/assets/1f3be9ac-b6cb-41b3-afd4-a95dcedfc164" />
